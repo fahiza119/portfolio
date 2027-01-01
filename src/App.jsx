@@ -47,7 +47,7 @@ function Hero() {
       </motion.div>
     </div>
     <motion.div style={{y}} className="self-center justify-self-center lg:justify-self-end w-full max-w-sm aspect-[4/5] rounded-t-full overflow-hidden border-2 border-teal bg-teal/10 grid place-items-center">
-      {photo ? <img src="/profile.webp" alt={me.name} onError={() => setPhoto(false)} className="w-full h-full object-cover"/> : <span className="font-display text-8xl text-teal">AF</span>}
+      {photo ? <img src="/profile.png" alt={me.name} onError={() => setPhoto(false)} className="w-full h-full object-cover"/> : <span className="font-display text-8xl text-teal">AF</span>}
     </motion.div>
     <a href="#about" className="flex gap-2 text-sm"><ArrowDown/> Scroll down</a>
   </div></section>
